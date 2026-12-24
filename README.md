@@ -119,7 +119,7 @@ Developed an interactive dashboard with eight pages:
 
 ### 01. Overview
 
-![Overview](<AQI 2026 SS/C 01 - Overview.png>)
+![Overview](<AQI 2026 SS/01 - Overview.png>)
 
 ### 02. Delhi
 
@@ -143,7 +143,7 @@ Developed an interactive dashboard with eight pages:
 
 ### 07. Hyderabad
 
-![Hyderabad](<AQI 2026 SS/07- Hydrabad.png>)
+![Hyderabad](<AQI 2026 SS/07 - Hydrabad.png>)
 
 ### 08. Key Insights
 
